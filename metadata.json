@@ -1,0 +1,7 @@
+{
+  "name": "AI Daily World News Live",
+  "description": "A cutting-edge news platform powered by Gemini AI, featuring real-time global news aggregation, search-grounded summaries, and AI-generated voice broadcasts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
